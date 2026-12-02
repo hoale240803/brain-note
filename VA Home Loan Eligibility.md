@@ -1,0 +1,1 @@
+https://www.va.gov/housing-assistance/home-loans/eligibility/
