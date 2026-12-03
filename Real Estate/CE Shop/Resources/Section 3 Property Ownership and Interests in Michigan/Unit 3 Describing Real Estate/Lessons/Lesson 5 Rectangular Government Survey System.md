@@ -77,13 +77,13 @@ Township lines
 
 ## Rectangular Government Survey
 
-[[Rectangular Government Survey System Sketch]]
+[[Rectangular Government Survey System Sketch.pdf]]
 
 A sample government survey sketch with some of the key terms included is in your resources. You can see that the parcel is divided into townships of 36 square miles. Townships are then divided into square mile sections. A square mile is equal to 640 acres.
 
 ## What’s the Legal Description?
 
-[[Rectangular Government Survey System]]
+[[Rectangular Government Survey System.pdf]]
 
 Which of the following accurately describes the parcel of land shown in this image?
 
@@ -100,9 +100,9 @@ Kennedy Township, Section 1 NW ¼ SE ¼ NE ¼
 
 ## How Many Acres?
 
-[[Rectangular Government Survey System]]
+[[Rectangular Government Survey System.pdf]]
 
-[[Rectangular Description]]
+[[Rectangular Description.pdf]]
 
 We mentioned earlier that one section is a square mile or 640 acres. Using the same parcel of land as the previous question, determine how many acres it is.
 

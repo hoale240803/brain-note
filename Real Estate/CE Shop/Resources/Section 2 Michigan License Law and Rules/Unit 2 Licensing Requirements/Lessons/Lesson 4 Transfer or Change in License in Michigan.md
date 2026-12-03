@@ -5,7 +5,7 @@ Chances are, at some point in your career as a real estate professional, you’l
 
 ## The License Transfer Process
 
-[[License Transfers or Changes in Michigan]]
+[[License Transfers or Changes in Michigan.pdf]]
 
 Put the steps of the salesperson transfer process in correct order.
 
@@ -20,7 +20,7 @@ The new employing broker approves the transfer in iCOLA ==🟢4==
 
 ## Alexander’s New Job
 
-[[License Transfers or Changes in Michigan]]
+[[License Transfers or Changes in Michigan.pdf]]
 
 Build the story using the following terms:
 
@@ -35,7 +35,7 @@ Excellent. The new employing broker should receive Alexander’s pocket card and
 
 ## Which are Requirements?
 
-[[License Transfers or Changes in Michigan]]
+[[License Transfers or Changes in Michigan.pdf]]
 
 Which of the following are rules for transferring a salesperson license in Michigan? Choose the four answers that apply.
 

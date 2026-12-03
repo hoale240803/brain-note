@@ -8,6 +8,36 @@ Basic property rights include the rights of:
 - Enjoyment - the right of the owner to use and enjoy the property in any legal manner
 - Possession - the right to occupy the property in privacy, which belongs to the legal title holder
 - Control - the owner controls the use of the property
+#### disposition
+
+The right of property owners to determine how, when, and if their property is to be sold or transferred.
+
+Ex. Someone who controls the disposition of a property gets to decide when it is sold.
+
+#### exclusion
+
+Properties classified by the General Assembly as special properties, which receive special tax treatment, ranging from total exclusion to partial exclusion.
+
+Ex. Joanna qualifies for exclusion tax where she doesn't have to pay tax on some of her gross income.
+
+#### quiet enjoyment
+
+This is a right of a tenant to enjoy the property without being dispossessed or trespassed upon, even by the landlord
+
+Ex. Leigh discovered that her landlord had been entering her apartment while she was at work. This is a violation of her right to quiet enjoyment.
+
+#### possession
+
+The right to live or work on a property
+
+Ex. When Sally signed the lease on space for her new candy shop, she immediately took possession.
+
+#### control
+
+The right of property owners to determine interest in their property for others
+
+Ex. If an owner has control over her property, it means she can determine how it is used.
+
 ## Another Right in the Bundle
 
 The bundle of rights is a common term that addresses the complexities of property ownership rights and helps to explain how a property can be “owned” by multiple parties at the same time. Because the rights can be separated, an owner can transfer one of them, such as the right to occupy the property through a lease, and still keep the rest.

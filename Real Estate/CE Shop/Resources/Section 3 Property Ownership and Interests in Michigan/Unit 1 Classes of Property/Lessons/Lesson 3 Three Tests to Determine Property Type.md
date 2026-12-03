@@ -40,7 +40,7 @@ Method of attachment
 
 ## Real Property or Personal Property Tests
 
-[[Three Tests to Determine Property Type]]
+[[Three Tests to Determine Property Type.pdf]]
 
 Match each scenario to the correct answer to indicate what type of test could be used by the courts to determine if the item was real property or personal property if a dispute arose between the seller and buyer. 
 

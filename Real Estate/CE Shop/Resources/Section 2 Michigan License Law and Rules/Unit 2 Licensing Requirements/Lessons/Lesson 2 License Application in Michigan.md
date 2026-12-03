@@ -28,7 +28,7 @@ One of the things that sets the broker license apart from the salesperson licens
 Lesson Resources
 
 [[MI Real Estate License Types and Roles Defined.pdf]]
-[[Michigan Real Estate License Eligibility Requirements]]
+[[Michigan Real Estate License Eligibility Requirements.pdf]]
 
 Malachi Eastman is interested in becoming a broker in Michigan. Which three of the following requirements must he meet?
 
@@ -42,7 +42,7 @@ At least 90 additional clock hours of pre-licensing education
 ==🔴Lifetime membership in a national professional organization for broker==
 
 ## Broker Facts
-[[Licensed Brokers in Michigan]]
+[[Licensed Brokers in Michigan.pdf]]
 [[Michigan Real Estate License Eligibility Requirements]]
 
 Which of the following statements are true about brokers in Michigan?
@@ -65,7 +65,7 @@ A significant difference between a broker and a salesperson license in Michigan 
 
 ## The Salesperson License
 
-[[MI Real Estate License Types and Roles Defined]]
+[[MI Real Estate License Types and Roles Defined.pdf]]
 
 Marty wants to be a licensed salesperson in Michigan. She has 40 hours of professional education and has completed the application. What does she need to do next to become licensed?
 

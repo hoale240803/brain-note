@@ -1,0 +1,5 @@
+Let's say you've got a new listing. Your seller, Mrs. Goldman, has lived in her house for 52 years, but now she's downsizing to a condo. A buyer makes an offer right away, and the deal is about to close. But just before closing, the buyer's agent does a walk-through and discovers that Mrs. Goldman has removed the antique light fixtures, dug up her rose bushes, and made off with the custom draperies, replacing them with others. "My mother bought me those light fixtures," Mrs. Goldman explains when you reach her by phone. "I planted those rose bushes, and promised them to my niece. I made those draperies with my own two hands. I never intended to sell any of those things, just the house." Is Mrs. Goldman within her rights? What’s included with the sale of real property? You'll have the answers to those questions by the end of this unit.
+
+Objectives
+
+- Differentiate between land, real estate, and real property.

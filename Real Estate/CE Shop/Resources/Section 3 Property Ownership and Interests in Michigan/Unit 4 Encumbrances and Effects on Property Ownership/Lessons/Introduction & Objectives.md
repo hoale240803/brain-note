@@ -1,0 +1,6 @@
+An encumbrance in real estate is any claim or lien on the property held by another person or entity that limits the owner’s use or rights or decreases the value of the property. Encumbrances impact the title to real estate, but in most cases, real estate can be transferred even with the encumbrance. An example is an easement by another to cross the owner’s property. This encumbers the property, limits its use (for instance, the owner couldn’t put a fence up barring access to the easement), and may diminish its value. However, the property can still be sold to another, with the new owner being equally encumbered. Encumbrances may be monetary or physical. A lien would be an example of a monetary encumbrance. At the time the property is sold, the lien would need to be paid off (and it can always be paid off prior to that). A physical encumbrance would be something like an easement or a restriction on the use of the land or an encroachment by another (such as a neighbor’s garage that crosses the border of the property).
+
+Objectives
+
+- Recognize common types of encumbrances.
+- Identify the types of liens that may be placed against a property.

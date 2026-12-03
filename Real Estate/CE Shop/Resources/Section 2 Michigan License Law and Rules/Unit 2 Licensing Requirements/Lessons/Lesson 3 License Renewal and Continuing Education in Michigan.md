@@ -1,7 +1,7 @@
 
 ## License Renewal in Michigan
 
-[[Michigan License Renewal Requirements]]
+[[Michigan License Renewal Requirements.pdf]]
 
 
 Now that you know what it takes to get a license in Michigan, let’s explore what it takes to maintain each of the different license types.
@@ -54,7 +54,7 @@ What is the CE requirement for brokers, associate brokers, and salespersons?
 
 ## Proration of CE Requirements
 
-[[Michigan License Renewal Requirements]]
+[[Michigan License Renewal Requirements.pdf]]
 
 Look at each situation and determine what the CE requirement will be for each.
 

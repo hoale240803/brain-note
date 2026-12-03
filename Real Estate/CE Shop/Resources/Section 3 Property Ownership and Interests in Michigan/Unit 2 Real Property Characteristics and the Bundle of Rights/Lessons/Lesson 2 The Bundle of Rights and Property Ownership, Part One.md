@@ -8,6 +8,7 @@ Ownership rights are an important component of real estate. But what is real est
 Ownership of land involves much more than a deed to a parcel and any building upon it. Owning property may also mean owning many rights related to the property. Take a look at the video to learn more about the bundle of rights and how it affects property ownership.
 
 ==🔴 *needvideo*==
+https://learn.leaponline.com/#/lp/17445547/lc/1883366?inquiryIndex=1
 [[Bundle of Rights Video Script.pdf]]
 
 
@@ -49,4 +50,8 @@ Building
 
 Mineral rights
 
-## 
+## The Bundle of Rights and Appraisers
+
+Appraisers must take the bundle of rights into account when valuing property, because the owner may separate each of these rights from the land by selling the right to another. For example, if an investor is interested in purchasing a large tract of land with lots of trees, with the intention of cutting them down and selling the timber, an appraiser needs to determine whether that right has already been sold to another party. If so, the land won't be nearly as valuable for a new owner.
+
+Here's another example: Suppose a buyer wants to purchase a piece of land that abuts a river. The buyer wants to build a summer campground there, complete with tubing, canoeing, and kayaking activities. But what if the water rights have already been sold to another party? Sorry, kids—put your paddles away.

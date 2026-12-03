@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "9693183d237536fd",
+        "id": "acdc281d3180b2e4",
         "type": "tabs",
         "children": [
           {
-            "id": "f1f0ef443568146e",
+            "id": "636cf74114cf86a5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Real Estate/CE Shop/Resources/Section 16 Taxation and Investment Basics in Michigan/Unit 2 Commercial, Industrial, and Income Property Investment in Michigan/Lessons/Lesson 1  Investment Basics _ Time Value of Money.md",
+                "file": "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 4 Encumbrances and Effects on Property Ownership/Lessons/Lesson 4.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lesson 1  Investment Basics _ Time Value of Money"
+              "title": "Lesson 4"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "_",
+                "query": "Introduction & Objectives",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,12 +79,11 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 357.5
+    "width": 427.5
   },
   "right": {
     "id": "8f71e73edf7ece1c",
@@ -187,44 +186,45 @@
       "bases:Create new base": false
     }
   },
-  "active": "48756b7977ac690a",
+  "active": "636cf74114cf86a5",
   "lastOpenFiles": [
-    "Real Estate/CE Shop/Resources/Section 16 Taxation and Investment Basics in Michigan/Unit 1 Tax Implications of Real Estate Ownership in Michigan/Lessons/Unit Exam.md",
-    "Real Estate/CE Shop/Resources/Section 16 Taxation and Investment Basics in Michigan/Unit 2 Commercial, Industrial, and Income Property Investment in Michigan/Lessons/Lesson 1  Investment Basics _ Time Value of Money.md",
-    "Real Estate/CE Shop/Resources/Section 16 Taxation and Investment Basics in Michigan/Unit 2 Commercial, Industrial, and Income Property Investment in Michigan/Lessons",
-    "Real Estate/CE Shop/Resources/Section 16 Taxation and Investment Basics in Michigan/Unit 1 Tax Implications of Real Estate Ownership in Michigan/Lessons/Lesson 3 All About 1031 Tax-Deferred Exchanges.md",
-    "Real Estate/CE Shop/Resources/Section 16 Taxation and Investment Basics in Michigan/Unit 1 Tax Implications of Real Estate Ownership in Michigan/Lessons/Lesson 2 Investors and Tax Depreciation in Michigan.md",
-    "Real Estate/CE Shop/Resources/Section 16 Taxation and Investment Basics in Michigan/Unit 1 Tax Implications of Real Estate Ownership in Michigan/Lessons/Lesson 1 Tax Deductions vs. Credits and the Tax and Revenue Reform Acts.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 5 Title Transfer Issues for Special Processes/Lessons/Unit Exam.md",
-    "Real Estate/CE Shop/Resources/Section 16 Taxation and Investment Basics in Michigan/Unit 1 Tax Implications of Real Estate Ownership in Michigan/Lessons",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 5 Title Transfer Issues for Special Processes/Lessons/Lesson 4 Closing Transactions in Michigan Wrap-Up.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 5 Title Transfer Issues for Special Processes/Lessons/Lesson 3 Title Transfer Issues with REOs.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 5 Title Transfer Issues for Special Processes/Lessons/Lesson 2 Title Transfer Issues with Foreclosures.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 5 Title Transfer Issues for Special Processes/Lessons/Lesson 1 Title Transfer Issues with Short Sales.md",
-    "Real Estate/CE Shop/Resources/Section 10 Contracts and Michigan Contract Law/Unit 5 Sales Contracts in Michigan/Lessons/Lesson 2 Sales Contracts in Michigan.md",
-    "Real Estate/CE Shop/Resources/Section 11 Property Conditions and Disclosures in Michigan/Unit 1 Michigan Property Condition, Disclosure, Inspections and Warranties/Lessons/Lesson 4 Do Licensees Have a Responsibility to Disclose in MI.md",
-    "Real Estate/CE Shop/Resources/Section 10 Contracts and Michigan Contract Law/Unit 5 Sales Contracts in Michigan/Lessons/Lesson 1 The Sales Contract A Contract with Many Names.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 4 Tax Considerations in Michigan/Lessons/Unit Exam.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 5 Title Transfer Issues for Special Processes/Lessons",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 4 Tax Considerations in Michigan/Lessons/Lesson 4 An Agent’s Responsibilities on Property Taxes.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 4 Tax Considerations in Michigan/Lessons/Lesson 3 Property Taxes ... Why_.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 4 Tax Considerations in Michigan/Lessons/Lesson 2 Transfer Tax.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 4 Tax Considerations in Michigan/Lessons/Lesson 1 Income Tax and Real Estate.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 3 Trust - Escrow Accounts/Lessons/Unit Exam.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 4 Tax Considerations in Michigan/Lessons",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 3 Trust - Escrow Accounts/Lessons/Lesson 3 Who Gets the Earnest Money_.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 3 Trust - Escrow Accounts/Lessons/Lesson 2 Escrow Management in Michigan.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 3 Trust - Escrow Accounts/Lessons/Lesson 1 Earnest Money and Escrow or Trust Accounts.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 2 Adjustments and Prorations/Lessons/Unit Exam.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 3 Trust - Escrow Accounts/Lessons",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 2 Adjustments and Prorations/Lessons/Lesson 2 Identifying and Calculating Prorations at Closing.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 2 Adjustments and Prorations/The Math of Closing_ Proration Rules and Methods.pdf",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 2 Adjustments and Prorations/Prorations at Closing.pdf",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 2 Adjustments and Prorations/Lessons/Lesson 1 Adjustments.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 2 Adjustments and Prorations/Lessons/Lesson 1 Vocab.md",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 2 Adjustments and Prorations/Lessons",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 1 Closing Statements and Disclosures/TRID - Loan Estimate - Completed Example.pdf",
-    "Real Estate/CE Shop/Resources/Section 15 Closing Transactions in Michigan/Unit 1 Closing Statements and Disclosures/TRID_ Required Disclosures.pdf",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 4 Encumbrances and Effects on Property Ownership/Untitled.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 4 Encumbrances and Effects on Property Ownership/Lessons/Lesson 4.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 4 Encumbrances and Effects on Property Ownership/Lessons/Lesson 3 Michigan Lien Priority.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 4 Encumbrances and Effects on Property Ownership/Lessons/Lesson 2 Types of Liens.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 4 Encumbrances and Effects on Property Ownership/All About Liens Flashcards.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 4 Encumbrances and Effects on Property Ownership/image.png",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 4 Encumbrances and Effects on Property Ownership/Lessons/Lesson 1 Encroachments or Easements.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 4 Encumbrances and Effects on Property Ownership/Lessons/Introduction & Objectives.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 3 Describing Real Estate/Lessons/Lesson 5 Rectangular Government Survey System.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 3 Describing Real Estate/Lessons/Lesson 4 Vocab.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 3 Describing Real Estate/Lessons/Lesson 4 Lot and Block.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 3 Describing Real Estate/Lessons/Lesson 3 Vocab.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 3 Describing Real Estate/Lessons/Lesson 3 Metes and Bounds.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 3 Describing Real Estate/Lessons/Lesson 2 Vocab.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 3 Describing Real Estate/Lessons/Lesson 2 Three Methods of Land Description.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 3 Describing Real Estate/Lessons/Lesson 1 Vocab.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 3 Describing Real Estate/Lessons/Lesson 1 Surveying and Describing Land.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 3 Describing Real Estate/Lessons/Introduction & Objectives.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 2 Real Property Characteristics and the Bundle of Rights/Lessons/Lesson 3 The Bundle of Rights and Property Ownership, Part Two.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 2 Real Property Characteristics and the Bundle of Rights/Lessons/Untitled.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 2 Real Property Characteristics and the Bundle of Rights/Lessons/Lesson 2 The Bundle of Rights and Property Ownership, Part One.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 2 Real Property Characteristics and the Bundle of Rights/Lessons/Lesson 1 Categories of Real Estate Characteristics.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 2 Real Property Characteristics and the Bundle of Rights/Lessons/Introduction & Objectives.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 1 Classes of Property/Lessons/Introduction & Objectives.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 1 Classes of Property/Lessons/Lesson 1 Vocab.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 1 Classes of Property/Lessons/Lesson 4 Vocab.md",
+    "Real Estate/CE Shop/Resources/Section 3 Property Ownership and Interests in Michigan/Unit 1 Classes of Property/Lessons/Lesson 4 Classes of Plants.md",
+    "Real Estate/CE Shop/Resources/Section 2 Michigan License Law and Rules/Unit 2 Licensing Requirements/Michigan License Renewal Requirements.pdf",
+    "Real Estate/CE Shop/Resources/Section 2 Michigan License Law and Rules/Unit 2 Licensing Requirements/Michigan Real Estate License Eligibility Requirements.pdf",
+    "Real Estate/CE Shop/Resources/Section 2 Michigan License Law and Rules/Unit 1 Duties and Powers of the Department and the Board/Article Six_ License Violations and Penalties in MI.pdf",
+    "Real Estate/CE Shop/Resources/Section 2 Michigan License Law and Rules/Unit 1 Duties and Powers of the Department and the Board/The Informal Conference.pdf",
+    "Real Estate/CE Shop/Resources/Section 2 Michigan License Law and Rules/Unit 1 Duties and Powers of the Department and the Board/Statement of Complaint Form.pdf",
+    "Real Estate/CE Shop/Resources/Section 2 Michigan License Law and Rules/Unit 1 Duties and Powers of the Department and the Board/Michigan Complaint Process.pdf",
+    "Real Estate/CE Shop/Resources/Section 2 Michigan License Law and Rules/Unit 1 Duties and Powers of the Department and the Board/Duties and Powers of the Department and the State Board of Real Estate.pdf",
+    "Real Estate/CE Shop/Resources/Section 2 Michigan License Law and Rules/Unit 1 Duties and Powers of the Department and the Board/Michigan Board of Real Estate Brokers and Salespersons.pdf",
+    "Real Estate/CE Shop/Resources/Section 2 Michigan License Law and Rules/Unit 1 Duties and Powers of the Department and the Board/Michigan Department of Licensing and Regulatory Affairs (LARA) Organizational Chart.pdf",
+    "Real Estate/CE Shop/Resources/Section 19 Michigan Pre-Licensing - Practice Exams/Final Exam/FinalExam-Part1.pdf",
     "Pasted image 20261201205725.png",
     "Pasted image 20261201205653.png",
     "Pasted image 20261201205618.png",
@@ -234,7 +234,6 @@
     "Pasted image 20261125113345.png",
     "Pasted image 20261125105817.png",
     "Pasted image 20261125104617.png",
-    "Pasted image 20261125104517.png",
     "Untitled.canvas",
     "AI/ByteByteGo/Behavioral Interview/Untitled.canvas",
     "Untitled 3.canvas",

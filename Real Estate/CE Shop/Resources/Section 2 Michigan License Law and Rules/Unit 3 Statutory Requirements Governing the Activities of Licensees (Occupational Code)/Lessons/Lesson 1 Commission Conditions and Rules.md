@@ -25,7 +25,7 @@ Before we wrap up this lesson, let's spend a couple minutes on inducements.
 
 ## Offering Inducements
 
-[[Inducements in Michigan]]
+[[Inducements in Michigan.pdf]]
 
 Determine whether this statement is true or false:
 

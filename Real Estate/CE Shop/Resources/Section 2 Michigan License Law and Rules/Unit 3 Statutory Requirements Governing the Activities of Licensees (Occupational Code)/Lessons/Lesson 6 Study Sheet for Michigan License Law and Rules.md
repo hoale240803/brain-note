@@ -1,4 +1,4 @@
-[[Study Sheet for Michigan License Law and Rules.pdf]]]
+[[Study Sheet for Michigan License Law and Rules.pdf]]
 
 ## Michigan License Law and Rules Flashcards
 ### Broker 
