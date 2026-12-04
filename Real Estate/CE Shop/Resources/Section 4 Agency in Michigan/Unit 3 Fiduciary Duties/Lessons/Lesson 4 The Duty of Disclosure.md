@@ -55,7 +55,7 @@ Disclose
 
 ## Observing Disclosure
 
-[[Disclosure Done Wrong: Transcript]]
+[[Disclosure Done Wrong_ Transcript.pdf]]
 
 Dave's hard at work again, or is he hardly working again? Let's see how he handles the duty of disclosure regarding his listing.
 

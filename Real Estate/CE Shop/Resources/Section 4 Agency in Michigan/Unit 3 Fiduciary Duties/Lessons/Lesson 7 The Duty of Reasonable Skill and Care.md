@@ -47,7 +47,7 @@ Outside expertise
 
 ## Observing Reasonable Skill and Care
 
-[[Reasonable Skill and Care Done Wrong: Transcript]]
+[[Reasonable Skill and Care Done Wrong_ Transcript.pdf]]
 
 Let's meet back up with Rachel. How does she handle reasonable skill and care? Let's watch.
 

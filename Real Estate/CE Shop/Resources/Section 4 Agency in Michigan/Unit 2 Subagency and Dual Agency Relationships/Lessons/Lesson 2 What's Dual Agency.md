@@ -109,7 +109,7 @@ Confidential
 
 ## Dual Agency Infographics
 
-[[Single-License Dual Agency Infographic]]
-[[Dual License Dual Agency Infographic]]
+[[Single-License Dual Agency Infographic.pdf]]
+[[Dual License Dual Agency Infographic.pdf]]
 
 Great job demonstrating your understanding of dual agency. We've covered some of the dual agency relationships you may run across. Even in states where dual agency is legal, a brokerage may have an office policy against acting as a dual agent. It's important you understand what your broker permits.

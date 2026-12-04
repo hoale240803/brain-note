@@ -22,7 +22,7 @@ Note: Buyer name and addresses shall not be disclosed.
 
 ## Observing Confidentiality
 
-[[Confidentiality, Done Wrong Transcript]]
+[[Confidentiality, Done Wrong Transcript.pdf]]
 
 Dave took some time off to go sailing, so let's check in with Taylor to see how he handles confidentiality (and whether he's picked up any of Dave's bad habits).
 
@@ -38,7 +38,7 @@ Nothing. He's acting in the client's best interests.
 
 ## Observing Confidentiality
 
-[[Confidentiality, Done Right Transcript]]
+[[Confidentiality, Done Right Transcript.pdf]]
 
 Taylor was found out, and he lost the Baker listing. Let's see if Skyler, the new listing agent for the Harborside property, picked up any of Hannah's good habits as we watch how he handles confidentiality.
 

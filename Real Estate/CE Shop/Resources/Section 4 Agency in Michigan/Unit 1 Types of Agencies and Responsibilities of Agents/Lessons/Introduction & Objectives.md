@@ -1,0 +1,6 @@
+The duties you owe to your client depend on the type of agency relationship that exists. Consumers still misunderstand the term, ‘agency,’ so it’s important for you to know the types of agency that may exist, and to ensure that anyone you work with or for has a full understanding of the type of agency being offered, and whom you represent. Whenever you act as an agent for another, that person is your client, and you owe specific duties to that client. These are obedience, loyalty, disclosure, confidentiality, accountability and reasonable skill and care. Those duties don’t change (except in the case of dual agency, which we’ll get into later). However, your responsibilities will change, depending on whom you represent. A seller’s agent will be responsible for getting the best price for the seller; a buyer’s agent will be responsible for getting the best price for the buyer. Let’s dig a little deeper now.
+
+Objectives
+
+- Define key terms related to agency.
+- Differentiate between the different types and responsibilities of agency relationships.
